@@ -1,4 +1,6 @@
 The Voidifier is a Block that, when attached to an ME Network, deletes the Items that are over a configured Limit.
+## Crafting
+![](https://github.com/28Smiles/AppliedAdditions/blob/master/img/crafting_voidifier.png)
 ## Configuration
 ![](https://github.com/28Smiles/AppliedAdditions/blob/master/img/config.png)
 
